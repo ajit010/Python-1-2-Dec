@@ -1,48 +1,48 @@
-# # Loops Examples 
+## Loops Examples 
 
-# for number in range(1,10):
-#     print(number)
-
-
-# Quanity based billing 
-
-# price = 500
-
-# for quantity in range (1,11):
-#     total = price * quantity
-
-#     print(f"Quantity: {quantity}, Total: {total}")
+for number in range(1,10):
+    print(number)
 
 
-# While Loop
+## Quanity based billing 
+
+price = 500
+
+for quantity in range (1,11):
+    total = price * quantity
+
+    print(f"Quantity: {quantity}, Total: {total}")
 
 
-# stock = 10
+## While Loop
 
-# while stock > 0:
-#     print(f"Selling Product. Available stock : {stock}")
-#     stock -= 1
 
-# print("Out of Stock")
+stock = 10
+
+while stock > 0:
+    print(f"Selling Product. Available stock : {stock}")
+    stock -= 1
+
+print("Out of Stock")
 
 
 
 ## Loop Control --- break (terminate loop)
 
-# for order in range(1,5):
-#     if order==3:
-#         break
+for order in range(1,5):
+    if order==3:
+        break
 
-#     print(order)
+    print(order)
 
 
 ## continue -- skip the iteration
 
-# for order in range(1,5):
-#     if order==3:
-#         continue
+for order in range(1,5):
+    if order==3:
+        continue
 
-#     print(order)
+    print(order)
 
 
 ## pass -- do nothing
