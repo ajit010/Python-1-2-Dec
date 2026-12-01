@@ -1,21 +1,21 @@
-# # classes and objects
+## Classes and Objects
 
 
-# class Product:       # Define a class
+class Product:       # Define a class
 
-#     def display(self):
-#         print("This is a product")
+    def display(self):
+        print("This is a product")
 
-#     # display -- Instance Method
+    # display -- Instance Method
 
-# laptop = Product()   # create instannce of class
+laptop = Product()   # create instance of class
 
-# mouse = Product()
+mouse = Product()
 
 
-# Product.display(laptop)
+Product.display(laptop)
 
-# laptop.display()
+laptop.display()
 
 
 
