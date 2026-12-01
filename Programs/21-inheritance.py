@@ -1,27 +1,27 @@
-# ## Inheritance :
+## Inheritance :
 
-# class Customer:
+class Customer:
 
-#     def __init__(self, name, email):
-#         self.name = name
-#         self.email = email
-
-
-#     def display(self):
-
-#         print(self.name, self.email)
+    def __init__(self, name, email):
+        self.name = name
+        self.email = email
 
 
-# class PremiumCustomer(Customer):
+    def display(self):
 
-#     def show_benefits(self):
+        print(self.name, self.email)
 
-#         print("Premium Customer Benefits")
 
-# new_customer = PremiumCustomer("Ajit", "ajit.singh@techlanders.com")
+class PremiumCustomer(Customer):
 
-# new_customer.display()
-# new_customer.show_benefits()
+    def show_benefits(self):
+
+        print("Premium Customer Benefits")
+
+new_customer = PremiumCustomer("Ajit", "ajit.singh@techlanders.com")
+
+new_customer.display()
+new_customer.show_benefits()
 
 
 ## Method Overriding
