@@ -1,37 +1,41 @@
-# Product Availability
+## Product Availability
 
-# stock = 10
+stock = 10
 
-# if stock > 0:
-#     print("product available ..")
+if stock > 0:
+    print("product available ..")
 
-# print("Program Completed")
-
-
-# Variables and Constants 
-
-# product_name="Laptop"
-
-# price=50000
-
-# quantity=2
-
-# in_stock=True
-
-# GST_RATE=0.18
+print("Program Completed")
 
 
-# print(product_name)
-# print(quantity)
-# print(price)
-# print(in_stock)
-# print(GST_RATE)
+## Variables and Constants 
+
+product_name="Laptop"
+
+price=50000
+
+quantity=2
+
+in_stock=True
+
+GST_RATE=0.18
 
 
-# print(type(price))
-# print(type(GST_RATE))
+print(product_name)
+print(quantity)
+print(price)
+print(in_stock)
+print(GST_RATE)
 
 
+## Type Check
+
+
+print(type(price))
+print(type(GST_RATE))
+
+
+## Type Conversion Demo
 
 price = "1500"
 
