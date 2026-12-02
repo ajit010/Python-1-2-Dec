@@ -6,16 +6,16 @@ def calculate_bill(price, quantity, discount=0):
 
     return subtotal - discounted_amount
 
-print(calculate_bill(1500,2,10))
+# print(calculate_bill(1500,2,10))
 
 
-## Lambda Function 
+# Lambda Function 
 
-def square(number):
+# def square(number):
 
-    return number ** 2
+#     return number ** 2
 
-print(square(5))
+# print(square(5))
 
 
 initial_prices = [500, 1000, 1500, 2000]
